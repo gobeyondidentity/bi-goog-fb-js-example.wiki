@@ -183,6 +183,7 @@ provider.addScope('email');
 const auth = getAuth(app);
 
 ```  
+Finally, the signout call is straightforward:  
 
 ### Add Signin and Signout functions
 Next, you'll need signin and signout functions. For signin, there is signin via redirect (signInWithRedirect), popup (signInWithPopup), or directly by providing credentials to the function call (signInWithCredential). The below example shows signin with redirect: 
