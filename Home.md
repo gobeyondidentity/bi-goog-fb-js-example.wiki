@@ -108,7 +108,7 @@ Using the guidance [here](https://developer.beyondidentity.com/guides/integrate-
 
 ## Create the app in VS Code  
 At this point, you have completed the configuration steps in Google/Firebase and Beyond Identity. The next step is to create your web app.  
-The steps below walk you through the key steps to integrating Google/Firebase auth using Beyond Identity into your app. You can find the complete example app [here]().  
+The steps below walk you through the key steps to integrating Google/Firebase auth using Beyond Identity into your app. You can find the complete example app [here](https://github.com/gobeyondidentity/bi-goog-fb-js-example).  
 
 >For these steps I used this helpful Firebase video: https://youtu.be/rQvOAnNvcNQ within the article https://firebase.google.com/docs/web/setup:  
 
@@ -174,7 +174,7 @@ const firebaseConfig = {
  ```  
 
 ## Build out the auth flow
-The below code snippets show the key pieces of the auth flow for your web app. To see them in context, refer to the  [example app]().  
+The below code snippets show the key pieces of the auth flow for your web app. To see them in context, refer to the [example app](https://github.com/gobeyondidentity/bi-goog-fb-js-example).  
 
 ### Initialize Firebase objects
 At the entry point to your web app, you'll need to initialize the Firebase objects that the other functions will use. 
@@ -257,33 +257,18 @@ async function authStateObserver(user) {
   ```
 
 ## Download example app
-Find a complete example app [here]().  
+Find a complete example app [here](https://github.com/gobeyondidentity/bi-goog-fb-js-example).  
 
 ## Run the example app
-Once you have downloaded the example app, use the following steps to run it:  
-
-### Install remaining dependencies
- - In the VS Code terminal, execute the following command to install dependencies firebase, webpack and serve 
+Use the following steps in the VS Code terminal to clone the example app, install dependencies, generate client-side code, and execute the app:  
 ```
-npm install 
+git clone https://github.com/sublimezeal/bi-goog-firebase-example.git
+cd bi-goog-firebase-example
+npm install
+.\node_modules\.bin\webpack
+serve dist
 ```  
- - In the VS Code terminal, execute webpack.  Use the relative path node_modules/.bin/webpack from your app's top level directory path
- 
-```
-C:\<your app's path>\node_modules\.bin\webpack
-```  
-> Running this cmd for the first time generates the folder dist, containing bundle.js  
-
-### Start the app
- - in the VS Code terminal, execute serve dist/ 
- ```
- serve dist/
- ```
-> If you get a path error that "'serve' is not recognized as an internal or external command", try the following in the VS Code terminal
- ```
- npm install --global serve
- serve dist/
- ```  
+Then, navigate a browser to http://localhost:3000.  
 
 ## Reference: helpful links to key urls used for this guide
 [codelab](https://firebase.google.com/codelabs/firebase-web)  
