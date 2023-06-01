@@ -90,13 +90,9 @@ Once you've populated all of the above configuration options, click **Submit** t
 | Client secret | Copy the Client Secret from your BI app's configuration, External Protocol tab |  
 3. Make a note of the callback URL for the OIDC provider that you just created. You'll need it immediately below. The url pattern should be "https://{your_google-firebase_project_name}.firebaseapp.com/__/auth/handler"  
 
-<br>
-
 ## Update the Redirect URI for Google/Firebase in Beyond Identity  
 1. Return to your Beyond Identity tenant
 2. Copy callback URL to your app's Redirect URI, located on the app's External Protocol configuration tab.  
-
-<br>
 
 ## Create a BI identity and passkey for testing
 Using the guidance [here](https://developer.beyondidentity.com/guides/integrate-firebase#create-an-identity), create a new identity and passkey to use for testing your app. Ensure that you create the identity in the same realm as the test app created above.  
