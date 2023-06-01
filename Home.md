@@ -183,8 +183,6 @@ provider.addScope('email');
 const auth = getAuth(app);
 
 ```  
-Finally, the signout call is straightforward:  
-
 ### Add Signin and Signout functions
 Next, you'll need signin and signout functions. For signin, there is signin via redirect (signInWithRedirect), popup (signInWithPopup), or directly by providing credentials to the function call (signInWithCredential). The below example shows signin with redirect: 
 ```javascript
@@ -212,7 +210,7 @@ getRedirectResult(auth).then((result) => {
     //handle signin error
   })
 ```  
-
+Finally, the signout call is straightforward:  
 ```javascript
   //initiate signout
   function signOutUser() {
@@ -222,7 +220,7 @@ getRedirectResult(auth).then((result) => {
 ```
 
 ### Add auth state observer
-You can register a function to execute every time the auth state changes. For example, you can update the UI accordingly.
+To keep track of auth state, you can register a function to execute every time the auth state changes. For example, you can update the UI accordingly.
 ```javascript
   //subscribe to auth state changes
   onAuthStateChanged(auth, authStateObserver);
