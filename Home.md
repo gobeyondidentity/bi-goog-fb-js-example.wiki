@@ -29,11 +29,6 @@ For Google projects, ensure you have upgraded the project to Firebase Authentica
 3. Complete creating the new app. The UI will present a web snippet with the rest of the config required. It should look like the example below.  You'll need this for your web app's code, but we'll let you know how to retrieve it later. Still, feel free to save this away in a text file for now.
 
 ```
-  // Example Firebase configuration
-//UPDATE THE CONST BELOW WITH YOUR FIREBASE PROJECT CONFIG:
-//You can retrieve the config snippet via the firebase console project overview page: https://console.firebase.google.com/u/0/, 
-// click into your project, upper left project settings (gear icon),
-// scroll down in the main panel to Your apps - Web apps:
 const firebaseConfig = {
    //your firebase web app config here:
    apiKey: "{your_api_key}",
