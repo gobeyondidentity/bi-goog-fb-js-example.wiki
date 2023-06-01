@@ -30,13 +30,18 @@ For Google projects, ensure you have upgraded the project to Firebase Authentica
 
 ```
   // Example Firebase configuration
+//UPDATE THE CONST BELOW WITH YOUR FIREBASE PROJECT CONFIG:
+//You can retrieve the config snippet via the firebase console project overview page: https://console.firebase.google.com/u/0/, 
+// click into your project, upper left project settings (gear icon),
+// scroll down in the main panel to Your apps - Web apps:
 const firebaseConfig = {
-  apiKey: "AIzaSyDLCmDgpUWo1mRKkFJIumPgsB99sAsQdEw",
-  authDomain: "ffffff-2943b.firebaseapp.com",
-  projectId: "ffffff-2943b",
-  storageBucket: "ffffff-2943b.appspot.com",
-  messagingSenderId: "214649798725",
-  appId: "1:214649798725:web:ceeead22bcf88ba2fc632c"
+   //your firebase web app config here:
+   apiKey: "{your_api_key}",
+   authDomain: "{your_project_name}.firebaseapp.com",
+   projectId: "{your_project_id}",
+   storageBucket: "{your_project_id}.appspot.com",
+   messagingSenderId: "{your_sender_id}",
+   appId: "{your_app_id}"
 };
 ```  
 
