@@ -252,7 +252,7 @@ async function authStateObserver(user) {
   ```
 
 ## Download example app
-Find a complete example app [here](https://github.com/gobeyondidentity/bi-goog-fb-js-example).  
+The code snippets above showed you the key JavaScript functions required to add sign in and sign out to your app. For a complete example showing those functions in context, find our example app [here](https://github.com/gobeyondidentity/bi-goog-fb-js-example).  
 
 ## Run the example app
 Use the following steps in the VS Code terminal to clone the example app, install dependencies, generate client-side code, and execute the app:  
