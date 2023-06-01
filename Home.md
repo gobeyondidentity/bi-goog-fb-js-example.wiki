@@ -195,6 +195,7 @@ Next, you'll need signin and signout functions. For signin, there is signin via 
   
   }
 ```  
+In Firebase, the signin functions have explicit functions to retrieve their results. The below shows a function you can use in your page to retrieve results of a redirect based signin. If no signin has taken place, the function will return null:  
 
 ```javascript 
 //get results of the 'await signInWithRedirect(auth, provider);' call
