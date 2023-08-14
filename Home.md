@@ -1,3 +1,6 @@
+The content on this page is out of date and will be removed soon.
+See the current guidance for this scenario here: https://developer.beyondidentity.com/docs/next/google-identity-platform
+
 ## Scenario 
 In this walk through, we will add passkey based sign on for Google Identity Platform identities to a Javascript web app using the Firebase SDK. The flow works as follows:  
 As shown in the diagram below, the web app will send an OIDC sign on request to the Google Identity Platform, which will then send an OIDC request to Beyond Identity.  
